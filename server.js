@@ -8,8 +8,8 @@ import {readSnapshots,compareSnapshots,assertVersionHistory} from './engine/snap
 import {inspectResearch} from './engine/research/inspection.js';
 import {sourceFreshness} from './engine/research/freshness.js';
 import {researchFreshness} from './engine/research/research-freshness.js';
-const files={'/':'index.html','/app.js':'app.js','/zh-hant.js':'zh-hant.js','/style.css':'style.css'};
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8'};
+const files={'/':'index.html','/app.js':'app.js','/zh-hant.js':'zh-hant.js','/style.css':'style.css','/manifest.webmanifest':'manifest.webmanifest','/icons/icon.svg':'icons/icon.svg','/icons/apple-touch-icon.png':'icons/apple-touch-icon.png','/icons/icon-192.png':'icons/icon-192.png','/icons/icon-512.png':'icons/icon-512.png','/icons/icon-maskable-512.png':'icons/icon-maskable-512.png'};
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.webmanifest':'application/manifest+json; charset=utf-8','.svg':'image/svg+xml','.png':'image/png'};
 export function createServer(root=ROOT) {
  return http.createServer(async(req,res)=>{
   res.setHeader('X-Content-Type-Options','nosniff');res.setHeader('Cache-Control','no-store');

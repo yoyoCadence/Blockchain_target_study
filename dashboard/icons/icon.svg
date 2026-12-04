@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <!-- 持有人價值研究 — graphic candidate (style H, brand mark).
+       Idea: the app's own thesis sign, "≠" (network adoption ≠ holder value), whose slash is a
+       slice: a thin sector of a token, cutting the equation. Paper tile and forest ink are the
+       app's own; the bronze is its economic-link colour. No light source. -->
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F8F9F3"/><stop offset="1" stop-color="#E6EBDD"/>
+    </linearGradient>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="1024" height="1024">
+      <rect width="1024" height="1024" fill="#fff"/>
+      <path d="M668 228 L478.6 797.3 A600 600 0 0 1 320.5 717.1 Z" fill="none" stroke="#000" stroke-width="60" stroke-linejoin="round"/>
+    </mask>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#tile)"/>
+  <g fill="#173B36" mask="url(#cut)"><rect x="208" y="312" width="608" height="144"/><rect x="208" y="552" width="608" height="144"/></g>
+  <path d="M668 228 L478.6 797.3 A600 600 0 0 1 320.5 717.1 Z" fill="#9A6B30"/>
+</svg>
